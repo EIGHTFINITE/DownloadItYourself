@@ -1,10 +1,2 @@
 {
-  "GHSA-3g3m-2fjr-6pw4": {
-    "active": true,
-    "notes": "Only parses sanitized data from the npm registry. Will be addressed by npm in a future dependencies update"
-  },
-  "GHSA-g3hv-75wg-m249": {
-    "active": true,
-    "notes": "Only parses sanitized data from the npm registry. Will be addressed by npm in a future dependencies update"
-  }
 }
